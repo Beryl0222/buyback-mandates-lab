@@ -34,6 +34,11 @@ class InputBundleTest(unittest.TestCase):
         _, records = read_table(DATA, 'cash_accounts')
         funds = {row['fund']: row for row in records}
         self.assertLess(events['E2']['arrived'], events['E3']['arrived'])
+        _, records = read_table(DATA, 'order_intent')
+        intents = {row['id']: row for row in records}
+        self.assertEqual(events['E11']['intent'], intents['O7']['id'])
+        self.assertLess(intents['O7']['received_at'], events['E10']['arrived'])
+        self.assertLess(events['E10']['arrived'], events['E11']['arrived'])
         self.assertGreater(events['E6']['arrived'], bank['BA2']['arrived'])
         self.assertGreater(events['E5']['due'], funds['L-1']['end'])
 
