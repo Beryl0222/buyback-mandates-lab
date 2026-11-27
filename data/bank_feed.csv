@@ -1,0 +1,5 @@
+bank_ref,arrived,batch,fund,kind,amount,payment_id
+BA1,2026-05-19T08:30:00+08:00,S1,L-1,submitted,551.40,P-1
+BA2,2026-05-19T09:00:00+08:00,S1,L-1,debited,551.40,P-1
+BA3,2026-05-19T09:01:00+08:00,S1,OWN,debited,52.50,P-2
+BA4,2026-05-20T12:00:00+08:00,S1,L-1,refunded,61.50,P-1

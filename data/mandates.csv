@@ -1,0 +1,4 @@
+plan,issuer,security,from_day,through_day,price_cap,share_cap,fund
+R-A,QJ,QJ.X,2026-05-18,2026-05-20,11.00,100,L-1
+R-B,QJ,QJ.X,2026-05-18,2026-05-22,10.50,100,OWN
+R-C,QJ,QJ.X,2026-05-18,2026-05-22,11.00,100,L-2
